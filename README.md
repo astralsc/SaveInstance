@@ -20,7 +20,7 @@ This was meant entirely for elysian, and so it will probably not work if you use
 
 I've published this as a script, so you can call GetObjects on it, and then can call loadstring on it's source:
 
-**loadstring(game:GetObjects("rbxassetid://519083652")[1].Source)()**
+**loadstring(game:HttpGet("https://raw.githubusercontent.com/astralsc/SaveInstance/refs/heads/master/Source/SaveInstance.lua", true))()**
 
 What it generates:
 
