@@ -96,7 +96,7 @@ for i,v in next, rawApi do
 	local itemType = v.type
 	if itemType == 'Property' then
 		local canAllow = true
-		for j,k in next, v.tags do
+		for j,k in next, (v.tags or {}) do
 			if k == 'RobloxPlaceSecurity' or k == 'deprecated' then
 				canAllow = false
 			end
