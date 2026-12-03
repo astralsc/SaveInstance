@@ -324,4 +324,4 @@ end
 finish = tick()
 
 saveinstance(main.Name .. '.rbxl', main)
-printconsole('Saved: ' .. main.Name .. '.rbxl to elysian -> workspace in ' .. finish - start .. ' seconds.')
+print('Saved: ' .. main.Name .. '.rbxl to elysian -> workspace in ' .. finish - start .. ' seconds.')
