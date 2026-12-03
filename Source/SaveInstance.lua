@@ -12,7 +12,7 @@ local blockedProperties = {'Workspace', 'LocalPlayer'}
 local properties = {}
 
 local rawApi = nil
-local apiUrl = 'https://anaminus.github.io/rbx/json/api/latest.jsonhttps://raw.githubusercontent.com/astralsc/SaveInstance/refs/heads/master/Source/api/latest.json'
+local apiUrl = 'https://raw.githubusercontent.com/astralsc/SaveInstance/master/Source/api/latest.json'
 
 local flags = {
 	['TerrainBlocks'] = 0,
